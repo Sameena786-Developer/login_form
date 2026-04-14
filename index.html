@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="practice.css">
+</head>
+
+<body>
+
+
+    <div id="container">
+        <div>
+            <p>login form</p>
+            <form id="myform"
+            action="https://formspree.io/f/mgorveab" method="POST">
+                <input type="text" name="name" placeholder="Enter name">
+                <input type="number" name="number" placeholder="Enter number">
+                <input type="email" name="email" id="email" placeholder="Enter email">
+                <button onclick="submit">submit</button>
+            </form>
+        </div>
+    </div>
+    <p id="sub" style="color: lightgreen; display: none;">Submitted successfully</p>
+
+
+
+    <script src="practice.js"></script>
+</body>
+
+</html>
